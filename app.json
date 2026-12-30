@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Smart Inventory Manager",
+    "slug": "smart-inventory-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.smartinventory.manager"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "e8d0b79e-7e9e-4368-beb2-df71c2f19d52"
+      }
+    }
+  }
+}
